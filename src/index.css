@@ -1,0 +1,10 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body { @apply bg-bmw-bg text-slate-200 font-sans antialiased; background-image: radial-gradient(circle at 20% 0%, rgba(28,105,212,.12), transparent 40%); min-height:100vh; }
+.panel { @apply bg-bmw-panel border border-bmw-line rounded-xl; }
+.btn { @apply px-4 py-2 rounded-lg text-sm font-semibold border transition; }
+@keyframes belt { from { background-position: 0 0 } to { background-position: 40px 0 } }
+.belt { background-image: repeating-linear-gradient(90deg,#1E2733 0 20px,#2a3646 20px 40px); animation: belt 1s linear infinite; }
+.pulse-bad { animation: pb 1s ease-in-out infinite; }
+@keyframes pb { 50% { box-shadow: 0 0 24px rgba(255,77,94,.7) } }
+@keyframes spin { to { transform: rotate(360deg) } }
+.spin-fast { animation: spin .4s linear infinite } .spin-slow { animation: spin 2s linear infinite }
